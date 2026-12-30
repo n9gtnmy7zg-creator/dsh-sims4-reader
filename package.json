@@ -1,0 +1,28 @@
+{
+  "name": "@local/dsh-sims4-reader",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Read-only tools that read local The Sims 4 save files: households, sims, careers, skills, traits and relationships.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": ">=0.2.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "py"
+  ]
+}

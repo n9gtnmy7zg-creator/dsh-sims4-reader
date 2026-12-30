@@ -1,0 +1,5 @@
+# Sims 4 reader bundle: one Host plugin row that registers the sims4_* tools.
+- insert:
+    - id: sims4-reader
+      name: '@local/dsh-sims4-reader'
+      config: {}

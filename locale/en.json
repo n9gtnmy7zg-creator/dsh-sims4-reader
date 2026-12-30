@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Sims 4 save reader",
+    "description": "Adds read-only tools sims4_saves / sims4_households / sims4_sims / sims4_sim that read local The Sims 4 save files: households, sims, careers, skills, traits and relationships.",
+    "detail": "docs/DETAIL.md"
+  }
+}

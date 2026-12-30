@@ -1,0 +1,46 @@
+Third-party notices
+===================
+
+This plugin bundles or depends on the following third-party software.
+
+sims4mcp
+--------
+Source: https://github.com/FelixInBytes/sims4mcp
+Vendored at: py/sims4mcp/
+Notes: The save-file parser used by this plugin. The upstream repository does
+not declare a license; the code is redistributed here as-is for parsing local
+The Sims 4 save files, with attribution to its author (FelixInBytes).
+
+Llama Logic .proto definitions
+------------------------------
+Source: https://github.com/Llama-Logic/LlamaLogic
+License: MIT
+Vendored at: py/sims4mcp/protos/ (see LICENSE-LlamaLogic)
+
+Protocol Buffers (Python runtime)
+---------------------------------
+Source: https://github.com/protocolbuffers/protobuf
+License: BSD-3-Clause
+Vendored at: py/google/protobuf/
+Copyright 2008 Google Inc. All rights reserved.
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+  * Redistributions of source code must retain the above copyright notice,
+    this list of conditions and the following disclaimer.
+  * Redistributions in binary form must reproduce the above copyright notice,
+    this list of conditions and the following disclaimer in the documentation
+    and/or other materials provided with the distribution.
+  * Neither the name of Google Inc. nor the names of its contributors may be
+    used to endorse or promote products derived from this software without
+    specific prior written permission.
+
+DeepSeek Harness (DSH)
+----------------------
+Source: https://github.com/deepseek-ai
+Notes: Host runtime and plugin APIs (`@deepseek-ai/dsh-tools`).
+
+The Sims 4
+----------
+"The Sims 4" is a trademark of Electronic Arts Inc. This plugin is an
+unofficial fan-made reader for local save files and is not affiliated with,
+endorsed by, or sponsored by Electronic Arts Inc.

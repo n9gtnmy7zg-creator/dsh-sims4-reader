@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="s4r-roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5f9bf5"/>
+      <stop offset="1" stop-color="#2f5fd0"/>
+    </linearGradient>
+    <linearGradient id="s4r-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a9c6fb"/>
+      <stop offset="1" stop-color="#7aa2ee"/>
+    </linearGradient>
+    <linearGradient id="s4r-gem" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a5ecab"/>
+      <stop offset="1" stop-color="#3aa35a"/>
+    </linearGradient>
+  </defs>
+  <path d="M18 4 32.5 16.2H3.5z" fill="url(#s4r-roof)"/>
+  <rect x="8" y="16" width="20" height="15.5" rx="2.2" fill="url(#s4r-wall)"/>
+  <path d="M18 13.2 23.4 18.6 18 25.4 12.6 18.6z" fill="url(#s4r-gem)"/>
+  <path d="M18 13.2 23.4 18.6H12.6z" fill="#ffffff" opacity="0.28"/>
+</svg>

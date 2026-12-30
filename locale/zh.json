@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "模拟人生4 存档读取",
+    "description": "新增只读工具 sims4_saves / sims4_households / sims4_sims / sims4_sim：读取本机《模拟人生4》存档，列出家庭、模拟市民、职业、技能、特质与关系。",
+    "detail": "docs/DETAIL.md"
+  }
+}
